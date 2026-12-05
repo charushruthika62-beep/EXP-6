@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |CHARU SURUTHIKA R | **Reg. No.:** |26019604 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |5.12.26 | **Batch / Section:** |260DJ084 |
 
 ---
 
